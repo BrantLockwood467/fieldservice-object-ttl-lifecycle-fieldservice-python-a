@@ -1,0 +1,19 @@
+# fieldservice-object-ttl-lifecycle-fieldservice-python-a
+
+> Python service example for expiring field-service work-order objects with a lifecycle rule and scheduled sweep.
+
+## What this repository proves
+
+User outcome: A typed retention decision and small provisioning service for work-order photos.
+Use case: field-service-retention
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.bucket.set_lifecycle`
+
+Infrai capabilities used: storage.bucket.create, storage.bucket.set_lifecycle, cron.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_field_service_lifecycle.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
